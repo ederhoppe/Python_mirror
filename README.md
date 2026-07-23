@@ -11,6 +11,6 @@ Este programa permite al usuario ingresar una cadena de texto y genera como resu
 
 ## Ejemplo de Ejecución
 
-1. **Entrada Frase:** "Hola Mundo"
+1. **Entrada Frase:** "Hola Mundo 44"
 2. **Proceso:** Rebanado de texto con `[::-1]`
-3. **Resultado:** "La version espejo es: odnuM aloH"
+3. **Resultado:** "La version espejo es: 44 odnuM aloH"
